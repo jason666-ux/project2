@@ -381,5 +381,6 @@ const obfuscatedMap = {
   "vt5biv": "BQADAQAD3w4AAk0IMUQh_5Wce5amnRYE",
   "mfpbc0": "BQADAQADRhUAAo1OWESrsAOs6iPKNBYE",
   "3riik9": "BQADAQADVxUAAo1OWESSBnEW4x-YNxYE",
-  "at5lip": "BQADAQADuwsAAms8yESHPo1mjjs7yRYE"
+  "at5lip": "BQADAQADuwsAAms8yESHPo1mjjs7yRYE",
+  "syu979": "BQADAQADzQsAAms8yEQJNPoEQPsbIxYE"
 };
