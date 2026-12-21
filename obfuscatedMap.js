@@ -1,3 +1,4 @@
 const obfuscatedMap = {
-  "8nk50e": "https://t.me/sepalanthaya_bot?start=BQADAQAD_AgAAvKpSUXjiDxAE2GTnhYE"
+  "8nk50e": "https://t.me/sepalanthaya_bot?start=BQADAQAD_AgAAvKpSUXjiDxAE2GTnhYE",
+  "l00m3z": "https://t.me/sepalanthaya_bot?start=BQADAQADvxUAAvKpSUXmUmc7A_ncJBYE"
 };
